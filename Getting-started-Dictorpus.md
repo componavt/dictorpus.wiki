@@ -27,3 +27,10 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 
 ## Ubuntu ##
 ...
+
+# MySQL #
+```
+CREATE USER 'vepkar'@'localhost' IDENTIFIED BY 'some password';
+GRANT ALL ON vepkar.* TO vepkar@'localhost' identified by 'some password';
+FLUSH PRIVILEGES;
+```
