@@ -11,6 +11,8 @@ See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
 ## Windows ##
 Read [How To easy install Apache 2.4 and PHP 7 on Windows](http://www.awesomeprojects.xyz/2016/05/how-to-manually-install-apache-24-and.html).
 
+[Installing Apache 2.4 and PHP 7 for Development on Windows](https://danielarancibia.wordpress.com/2015/09/27/installing-apache-2-4-and-php-7-for-development-on-windows/).
+
 Apache http.conf should be:
 ```
 DocumentRoot "E:/all/projects/git/dictorpus"
