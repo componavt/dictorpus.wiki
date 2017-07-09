@@ -32,6 +32,8 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 ```
 sudo apt-get update
 sudo apt-get install php-mbstring php-xml
+cd /data/all/projects/git/dictorpus
+composer update
 ```
 
 # MySQL #
