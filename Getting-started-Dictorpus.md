@@ -32,8 +32,15 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 ```
 sudo apt-get update
 sudo apt-get install php-mbstring php-xml
-cd /data/all/projects/git/dictorpus
+cd path-to-dictorpus-project
 composer update
+php artisan key:generate
+php artisan cache:clear
+```
+
+If laravel is failing check the log file to see the cause:
+```
+dictorpus-project/storage/logs/laravel.log
 ```
 
 # MySQL #
