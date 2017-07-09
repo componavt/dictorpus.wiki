@@ -27,10 +27,11 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 ```
 
 
-## Ubuntu ##
+## Ubuntu 17.04 ##
 
 ```
-sudo apt-get install php-mbstring
+sudo apt-get update
+sudo apt-get install php-mbstring php-xml
 ```
 
 # MySQL #
