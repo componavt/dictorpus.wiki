@@ -31,7 +31,6 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 
 ```
 sudo apt-get install php-mbstring
-
 ```
 
 # MySQL #
