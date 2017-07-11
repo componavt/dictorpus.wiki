@@ -31,7 +31,7 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 
 ```
 sudo apt-get update
-sudo apt-get install php-mbstring php-xml
+sudo apt-get install php-mbstring php-xml php-curl
 cd path-to-dictorpus-project
 composer update
 php artisan key:generate
