@@ -8,6 +8,8 @@ See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-start
 
 See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
 
+See [Project setup](https://github.com/componavt/lexpoint/wiki/Project-setup) in Lexpoint.
+
 ## Windows ##
 Read [How To easy install Apache 2.4 and PHP 7 on Windows](http://www.awesomeprojects.xyz/2016/05/how-to-manually-install-apache-24-and.html).
 
