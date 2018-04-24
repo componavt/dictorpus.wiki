@@ -48,6 +48,6 @@ dictorpus-project/storage/logs/laravel.log
 # MySQL #
 ```
 CREATE USER 'vepkar_user'@'localhost' IDENTIFIED BY 'some password';
-GRANT ALL ON vepkar.* TO vepkar_user@'localhost' identified by 'some password';
+GRANT ALL ON vepkar.* TO vepkar_user@'localhost';
 FLUSH PRIVILEGES;
 ```
