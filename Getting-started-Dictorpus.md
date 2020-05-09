@@ -45,8 +45,21 @@ Let's setup LAMP and laravel.
 
 Enable mod_rewrite for Apache 2.4 (read [How to enable mod_rewrite for Apache 2.2](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-4), [Enabling mod_rewrite on Windows Apache for URL rewriting](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting)).
 
+### Git code  ###
+Clone this Git repository to your local folder.
+
+```
+$ git clone https://github.com/componavt/dictorpus.git
+```
+
 ### .env  ###
+Open the folder ./dictorpus
 Copy the file with settings `.env.example` to `.env`
+
+Set the password in the line instead of `dictorpus_pass`:
+```
+DB_PASSWORD=dictorpus_pass
+```
 
 See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
 
