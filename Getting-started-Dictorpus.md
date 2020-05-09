@@ -68,7 +68,7 @@ DB_PASSWORD=dictorpus_pass
 Dictorpus works with one user in MySQL:
   * **DB_USERNAME** can edit the database.
 
-Add users to the MySQL database. Grant privileges at database levels. Open MySQL command-line and run commands:
+Add this user to the MySQL database. Grant privileges at database levels. Open MySQL command-line and run commands:
 ```
 mysql>
 DROP user 'dictorpus_user'@'localhost';
