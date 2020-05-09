@@ -87,6 +87,8 @@ dictorpus-project/storage/logs/laravel.log
 ```
 
 # MySQL #
+[Problem with mysql root password](https://askubuntu.com/a/1065612/493153)
+
 ```
 CREATE USER 'vepkar_user'@'localhost' IDENTIFIED BY 'some password';
 GRANT ALL ON vepkar.* TO vepkar_user@'localhost';
