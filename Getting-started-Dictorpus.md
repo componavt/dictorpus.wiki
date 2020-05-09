@@ -58,7 +58,25 @@ copy the file with settings [`.env.example`](https://github.com/componavt/dictor
 
 Replace `dictorpus_pass` by your password:
 ```
+DB_DATABASE=dictorpus
+DB_USERNAME=dictorpus_user
 DB_PASSWORD=dictorpus_pass
+```
+
+### Grant privilegies ###
+
+Dictorpus works with one user in MySQL:
+  * **DB_USERNAME** can edit the database.
+
+Add users to the MySQL database. Grant privileges at database levels. Open MySQL command-line and run commands:
+```
+mysql>
+DROP user 'dictorpus_user'@'localhost';
+
+CREATE USER 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
+
+GRANT SELECT, INSERT, UPDATE, CREATE, DROP, INDEX ON dictorpus.* To 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
+FLUSH PRIVILEGES;
 ```
 
 See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
