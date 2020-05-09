@@ -53,8 +53,8 @@ $ git clone https://github.com/componavt/dictorpus.git
 ```
 
 ### .env  ###
-Open the folder ./dictorpus
-Copy the file with settings `.env.example` to `.env`
+Open the folder ./dictorpus, 
+copy the file with settings `.env.example` to `.env`.
 
 Set the password in the line instead of `dictorpus_pass`:
 ```
