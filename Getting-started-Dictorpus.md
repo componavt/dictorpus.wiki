@@ -1,4 +1,40 @@
 # Introduction #
+Read WAMP & LAMP how to install Apache, PHP and MySQL tutorials: Windows ([superuser](http://superuser.com/questions/748117/how-to-manually-install-apache-php-and-mysql-on-windows),
+[in Russian](http://www.softtime.ru/article/index.php?id_article=95)), Ubuntu ([one page](http://howtoubuntu.org/how-to-install-lamp-on-ubuntu)).
+
+Ubuntu: [Setting up virtual host](http://askubuntu.com/questions/128658/setting-up-virtual-host).
+
+Windows: Open file `httpd.conf`
+```
+gvim "C:\w\Apache Software Foundation\Apache2.2\conf\httpd.conf" 
+```
+Add the following text to `httpd.conf`:
+```
+<Directory "D:/all/inetpub">
+    Require all granted
+</Directory>
+
+<VirtualHost *:80>
+    DocumentRoot D:/all/inetpub/mediawiki-1.16.0.enwikt.20100824
+    ServerName  enwikt
+    ErrorLog D:/all/inetpub/logs/wikt_ru_error_log.txt
+    CustomLog D:/all/inetpub/logs/wikt_ru_log.txt common
+</VirtualHost>
+```
+  * Restart Apache.
+  * sudo apt-get install php-intl # Internationalization extension, see [stackoverflow](https://stackoverflow.com/a/42243651/1173350)
+  * sudo vim /etc/php/7.2/apache2/php.ini # enable: "extension=intl"
+  * sudo apt-get install php-xml php-mysql 
+  * sudo /etc/init.d/apache2 restart 
+  * select database name, e.g. `vepkar`.
+  * select storage engine: `InnoDB` <s><code>MyISAM</code></s>.
+  * select database character set: `Binary`.
+
+### Optimize LAMP ###
+[Optimizing and Fine-Tuning Your LAMP Server](http://blog.udacity.com/2015/03/optimizing-fine-tuning-lamp-server.html)
+```
+sudo apt-get install mysqltuner
+```
 
 Let's setup LAMP and laravel. 
 
