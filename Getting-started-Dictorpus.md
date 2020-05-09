@@ -46,7 +46,7 @@ Let's setup LAMP and laravel.
 Enable mod_rewrite for Apache 2.4 (read [How to enable mod_rewrite for Apache 2.2](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-4), [Enabling mod_rewrite on Windows Apache for URL rewriting](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting)).
 
 ### Git code  ###
-Clone this Git repository to your local folder.
+Clone this Git repository to your local folder `./dictorpus`.
 
 ```
 $ git clone https://github.com/componavt/dictorpus.git
