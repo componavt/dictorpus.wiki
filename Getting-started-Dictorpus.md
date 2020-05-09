@@ -56,12 +56,6 @@ $ git clone https://github.com/componavt/dictorpus.git
 Open the folder ./dictorpus, 
 copy the file with settings [`.env.example`](https://github.com/componavt/dictorpus/blob/master/.env.example) to `.env`
 
-Copy the example [`config_password_example.php`](https://github.com/componavt/piwidict/blob/master/src/examples/config_password_example.php) file to _config_password.php_ in the same folder `piwidict/src/examples`:
-```
-cp ~/piwidict/src/examples/config_password_example.php ~/piwidict/src/examples/config_password.php
-```
-
-
 Set the password in the following line instead of `dictorpus_pass`:
 ```
 DB_PASSWORD=dictorpus_pass
