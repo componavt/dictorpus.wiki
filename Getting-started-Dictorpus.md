@@ -56,7 +56,7 @@ $ git clone https://github.com/componavt/dictorpus.git
 Open the folder ./dictorpus, 
 copy the file with settings `.env.example` to `.env`.
 
-Set the password in the line instead of `dictorpus_pass`:
+Set the password in the following line instead of `dictorpus_pass`:
 ```
 DB_PASSWORD=dictorpus_pass
 ```
