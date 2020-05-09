@@ -30,12 +30,10 @@ Add the following text to `httpd.conf` (`/etc/apache2/sites-available/dictorpus.
 ```
   * Restart Apache.
   * sudo apt-get install php-intl # Internationalization extension, see [stackoverflow](https://stackoverflow.com/a/42243651/1173350)
-  * sudo vim /etc/php/7.2/apache2/php.ini # enable: "extension=intl"
+  * sudo vim /etc/php/7.4/apache2/php.ini # enable: "extension=intl"
   * sudo apt-get install php-xml php-mysql 
   * sudo /etc/init.d/apache2 restart 
-  * select database name, e.g. `vepkar`.
-  * select storage engine: `InnoDB` <s><code>MyISAM</code></s>.
-  * select database character set: `Binary`.
+
 
 ### Optimize LAMP ###
 [Optimizing and Fine-Tuning Your LAMP Server](http://blog.udacity.com/2015/03/optimizing-fine-tuning-lamp-server.html)
