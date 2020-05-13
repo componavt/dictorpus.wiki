@@ -75,11 +75,15 @@ DROP user 'dictorpus_user'@'localhost';
 
 CREATE USER 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
 
-GRANT SELECT, INSERT, UPDATE, CREATE, DROP, INDEX ON dictorpus.* To 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
+ALTER USER 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
+
+GRANT SELECT, INSERT, UPDATE, CREATE, DROP, INDEX ON dictorpus.* To 'dictorpus_user'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
 See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-started-Piwidict#grant-privilegies) in Piwidict project.
+
+If there is a problem with MySQL root password, see [this article](https://askubuntu.com/a/1065612/493153).
 
 See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
 
@@ -118,13 +122,4 @@ php artisan cache:clear
 If laravel is failing check the log file to see the cause:
 ```
 dictorpus-project/storage/logs/laravel.log
-```
-
-# MySQL #
-Solve the [problem with mysql root password](https://askubuntu.com/a/1065612/493153) if there is one.
-
-```
-CREATE USER 'vepkar_user'@'localhost' IDENTIFIED BY 'some password';
-GRANT ALL ON vepkar.* TO vepkar_user@'localhost';
-FLUSH PRIVILEGES;
 ```
