@@ -86,12 +86,10 @@ If there is a problem with MySQL root password, see [this article](https://askub
 See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
 
   * sudo apt-get update
-  * sudo apt-get install php-mbstring php-xml php-curl php-tokenizer
+  * sudo apt-get install php-xml php-mysql php-mbstring php-xml php-curl php-tokenizer php-json php-bcmath
 
-  * sudo gvim /etc/php/7.4/cli/php.ini # enable: "extension=intl"
-  * sudo vim /etc/php/7.4/apache2/php.ini 
-  * sudo apt-get install php-xml php-mysql 
-
+  * ?sudo gvim /etc/php/7.4/cli/php.ini # enable: "extension=intl"
+  * ?sudo vim /etc/php/7.4/apache2/php.ini 
 
 See [Project setup](https://github.com/componavt/lexpoint/wiki/Project-setup) in Lexpoint.
 
