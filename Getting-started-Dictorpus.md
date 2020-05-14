@@ -82,10 +82,11 @@ See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-start
 
 If there is a problem with MySQL root password, see [this article](https://askubuntu.com/a/1065612/493153).
 
-## Laravel ##
+## Laravel (Ubuntu 20.04) ##
 See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
 
   * sudo apt-get update
+  * sudo apt-get install php-mbstring php-xml php-curl
 
   * sudo gvim /etc/php/7.4/cli/php.ini # enable: "extension=intl"
   * sudo vim /etc/php/7.4/apache2/php.ini 
@@ -113,11 +114,9 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 ```
 
 
-## Ubuntu 17.04 ##
+## Ubuntu 20.04 ##
 
 ```
-sudo apt-get update
-sudo apt-get install php-mbstring php-xml php-curl
 cd path-to-dictorpus-project
 composer update
 php artisan key:generate
