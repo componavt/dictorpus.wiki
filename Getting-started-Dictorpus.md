@@ -82,7 +82,15 @@ See [Grant privilegies](https://github.com/componavt/piwidict/wiki/Getting-start
 
 If there is a problem with MySQL root password, see [this article](https://askubuntu.com/a/1065612/493153).
 
+## Laravel ##
 See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
+
+  * sudo apt-get update
+
+  * sudo gvim /etc/php/7.4/cli/php.ini # enable: "extension=intl"
+  * sudo vim /etc/php/7.4/apache2/php.ini 
+  * sudo apt-get install php-xml php-mysql 
+
 
 See [Project setup](https://github.com/componavt/lexpoint/wiki/Project-setup) in Lexpoint.
 
