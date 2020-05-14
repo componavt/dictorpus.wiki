@@ -86,7 +86,7 @@ If there is a problem with MySQL root password, see [this article](https://askub
 See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
 
   * sudo apt-get update
-  * sudo apt-get install php-mbstring php-xml php-curl
+  * sudo apt-get install php-mbstring php-xml php-curl php-tokenizer
 
   * sudo gvim /etc/php/7.4/cli/php.ini # enable: "extension=intl"
   * sudo vim /etc/php/7.4/apache2/php.ini 
