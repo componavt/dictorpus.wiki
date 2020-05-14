@@ -91,6 +91,18 @@ See Laravel [installation](https://laravel.com/docs/5.0#server-requirements).
   * ?sudo gvim /etc/php/7.4/cli/php.ini # enable: "extension=intl"
   * ?sudo vim /etc/php/7.4/apache2/php.ini 
 
+```
+cd path-to-dictorpus-project
+composer update
+php artisan key:generate
+php artisan cache:clear
+```
+
+If laravel is failing check the log file to see the cause:
+```
+dictorpus-project/storage/logs/laravel.log
+```
+
 See [Project setup](https://github.com/componavt/lexpoint/wiki/Project-setup) in Lexpoint.
 
 ## Windows ##
@@ -108,20 +120,4 @@ DocumentRoot "E:/all/projects/git/dictorpus"
 <VirtualHost *:80>
    DocumentRoot  E:/all/projects/git/dictorpus/public
 </VirtualHost>
-
-```
-
-
-## Ubuntu 20.04 ##
-
-```
-cd path-to-dictorpus-project
-composer update
-php artisan key:generate
-php artisan cache:clear
-```
-
-If laravel is failing check the log file to see the cause:
-```
-dictorpus-project/storage/logs/laravel.log
 ```
