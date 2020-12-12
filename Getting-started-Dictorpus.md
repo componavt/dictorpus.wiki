@@ -34,16 +34,23 @@ Add the following text to `httpd.conf` (`/etc/apache2/sites-available/dictorpus.
   * sudo apt-get install php-xml php-mysql 
   * sudo /etc/init.d/apache2 restart 
 
+### Enable Apache mod_rewrite ###
+
+Let's setup LAMP and Laravel. 
+
+Enable mod_rewrite for Apache 2.4 (read [How to enable mod_rewrite for Apache 2.2](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-4), [Enabling mod_rewrite on Windows Apache for URL rewriting](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting)).
+
+[Stack Overflow recommends](https://stackoverflow.com/a/5758551/1173350) in Ubuntu:
+```
+sudo a2enmod rewrite
+sudo /etc/init.d/apache2 restart
+```
 
 ### Optimize LAMP ###
 [Optimizing and Fine-Tuning Your LAMP Server](http://blog.udacity.com/2015/03/optimizing-fine-tuning-lamp-server.html)
 ```
 sudo apt-get install mysqltuner
 ```
-
-Let's setup LAMP and laravel. 
-
-Enable mod_rewrite for Apache 2.4 (read [How to enable mod_rewrite for Apache 2.2](http://stackoverflow.com/questions/869092/how-to-enable-mod-rewrite-for-apache-2-4), [Enabling mod_rewrite on Windows Apache for URL rewriting](https://webdevdoor.com/php/mod_rewrite-windows-apache-url-rewriting)).
 
 ### Git code  ###
 Clone this Git repository to your local folder `./dictorpus`.
