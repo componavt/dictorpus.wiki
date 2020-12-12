@@ -81,7 +81,7 @@ mysql>
 DROP user 'dictorpus_user'@'localhost';
 CREATE USER 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
 ALTER USER 'dictorpus_user'@'localhost' IDENTIFIED BY 'dictorpus_pass';
-GRANT SELECT, INSERT, UPDATE, CREATE, DROP, INDEX ON dictorpus.* To 'dictorpus_user'@'localhost';
+GRANT SELECT, INSERT, UPDATE, CREATE, DELETE, INDEX ON dictorpus.* To 'dictorpus_user'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
